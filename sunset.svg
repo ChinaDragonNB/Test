@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#76cff3"/>
+      <stop offset=".45" stop-color="#bbe6ef"/>
+      <stop offset="1" stop-color="#ffe3a6"/>
+    </linearGradient>
+    <linearGradient id="lake" x2="0" y2="1">
+      <stop stop-color="#f9efc3"/>
+      <stop offset=".45" stop-color="#83d9de"/>
+      <stop offset="1" stop-color="#59bece"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence baseFrequency=".7" numOctaves="3" stitchTiles="stitch"/>
+    </filter>
+  </defs>
+
+  <path fill="url(#sky)" d="M0 0H400V220H0z"/>
+  <circle cx="244" cy="143" r="52" fill="#fff9cb"/>
+  <path fill="#fffdf0" opacity=".7" d="M0 79Q25 71 57 75T95 82L155 86H0zM400 104Q363 98 336 103L305 110 257 112H400zM0 127L95 122 161 129H0z"/>
+  <g fill="none" stroke="#357584" stroke-width="2.5" stroke-linecap="round">
+    <path d="M108 49q11 0 15 8 5-12 18-13M154 71q8-1 12 5 4-9 12-10M86 101q6 0 9 4 2-7 10-8"/>
+  </g>
+
+  <path fill="#a1d3c7" d="M0 131L83 157 134 143 206 171 233 166 256 174 313 151 337 154 400 132V220H0z"/>
+  <path fill="#75bcb3" d="M0 150Q38 171 85 166T164 174L222 193Q264 188 304 169T400 161V220H0z"/>
+  <path fill="#4ba394" d="M0 151Q48 186 98 184T177 197L205 202H267Q305 181 338 180T400 160V220H0z"/>
+  <path fill="url(#lake)" d="M0 208H400V340H0z"/>
+  <path fill="#fff8cc" d="M211 209H281L250 212 267 215 220 217 241 219 282 221 204 224 257 226 267 229 240 231 256 233 213 237 264 239 237 242 290 246 205 250 251 253 229 257 265 260 217 264 250 267 235 270 270 275 210 276 248 273 218 271 235 268 204 264 247 260 216 256 237 253 194 249 263 246 226 243 253 240 200 237 246 232 226 230 251 229 190 224 260 221 205 217 251 215z"/>
+  <path fill="#ecfffd" d="M42 228L167 226 102 230zM145 241L193 240 168 243zM277 232L366 231 307 234zM172 265L210 263 188 266zM225 287L292 283 262 288zM277 251L324 249 301 252z"/>
+  <path fill="#307e77" d="M0 164L36 178Q79 197 122 196L178 205 224 208 0 212zM400 170L353 184Q341 192 305 198L257 208 400 213z"/>
+  <path fill="#4ea876" d="M0 200Q25 214 78 215L148 222 0 224zM400 206L360 213 314 221 400 224zM400 237Q373 243 348 255T278 275L308 278 249 291 400 302z"/>
+  <path fill="#176a57" d="M0 227Q38 257 82 260T166 294Q197 312 241 308L302 294Q345 273 400 261V340H0z"/>
+  <path fill="#176a57" d="M366 280l6-39-12 8 12-21-8 4 11-17-6 3 9-28 6 25-4-2 9 19-5-2 11 22-13-8 3 34zM338 291l2-29-8 3 9-17-6 4 10-25 6 23-4-2 9 19-10-5 2 24z"/>
+  <path filter="url(#grain)" opacity=".14" d="M0 0H400V340H0z"/>
+</svg>
