@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 300" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="grass" x2="0" y2="1">
+      <stop stop-color="#d9ee89"/>
+      <stop offset="1" stop-color="#91cd76"/>
+    </linearGradient>
+    <linearGradient id="bank" x2=".25" y2="1">
+      <stop stop-color="#9bd576"/>
+      <stop offset="1" stop-color="#4caf81"/>
+    </linearGradient>
+    <filter id="paper">
+      <feTurbulence type="fractalNoise" baseFrequency=".55" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComposite in2="SourceGraphic" operator="in"/>
+    </filter>
+    <g id="tree">
+      <path d="M0 0V-32" stroke="#327461" stroke-width="3"/>
+      <path fill="#358e6b" d="M0-92C7-92 14-49 14-27S5-7 0-7s-14-2-14-20S-6-92 0-92"/>
+      <path fill="#5fb578" d="M0-92C-7-76-10-17-2-9Q-15-10-14-30T-5-84Q-2-92 0-92"/>
+    </g>
+    <g id="grove">
+      <use href="#tree" transform="translate(-25 3) scale(.75)"/>
+      <use href="#tree"/>
+      <use href="#tree" transform="translate(23 4) scale(.56)"/>
+    </g>
+    <g id="flowers" fill="#fffde9">
+      <circle r="2.3"/><circle cx="13" cy="4" r="1.7"/><circle cx="32" cy="-5" r="2"/>
+      <circle cx="47" cy="-3" r="2.7"/><circle cx="56" cy="6" r="1.3"/>
+      <circle cx="21" cy="-8" r="2.3" fill="#ffe579"/><circle cx="70" cy="-2" r="2.4" fill="#ffe579"/>
+    </g>
+    <g id="daisy">
+      <path d="M15 94Q19 44 0 0" fill="none" stroke="#258b63" stroke-width="3"/>
+      <path fill="#278e67" d="M14 68Q-10 63-20 35 7 40 14 68M14 59Q15 32 38 24 33 48 14 59"/>
+      <g fill="#fffef4">
+        <ellipse cy="-10" rx="6" ry="11"/><ellipse cy="10" rx="6" ry="11"/>
+        <ellipse cx="-10" rx="11" ry="6"/><ellipse cx="10" rx="11" ry="6"/>
+        <ellipse cy="-10" rx="6" ry="11" transform="rotate(45)"/><ellipse cy="10" rx="6" ry="11" transform="rotate(45)"/>
+        <ellipse cy="-10" rx="6" ry="11" transform="rotate(-45)"/><ellipse cy="10" rx="6" ry="11" transform="rotate(-45)"/>
+      </g>
+      <circle r="7.5" fill="#ffcf49"/>
+    </g>
+    <path id="leaves" fill="#35996e" d="M0 0Q-34-45-67-60q35 0 60 37-10-39-3-64Q8-60 8-20q12-28 46-37Q24-25 22 0Z"/>
+  </defs>
+
+  <!-- The hills frame a small lake. -->
+  <path fill="#c5e8df" d="M0 67Q89 61 217 122T458 160Q524 132 620 162T842 141Q959 71 1041 101T1197 94Q1336 17 1440 52V231H0Z"/>
+  <path fill="#9edbc9" d="M0 100Q121 77 256 125T476 174Q506 163 593 188L754 193Q809 185 915 134T1116 127Q1224 158 1440 75V229H0Z"/>
+  <path fill="#83c9a7" d="M0 116Q147 77 319 160T612 197H803Q888 175 969 148T1198 161L1440 82V260H0Z"/>
+  <path fill="#99dfdf" d="M283 196H1030V259H283Z"/>
+  <path fill="#e7fff2" d="M435 202H760L542 206ZM586 215H842L709 218ZM776 204H911L801 207ZM458 222H621L589 225Z"/>
+
+  <use href="#grove" transform="translate(209 139) scale(.58)"/>
+  <use href="#tree" transform="translate(259 150) scale(.4)"/>
+  <path fill="#b3de81" d="M0 126Q179 101 355 178T686 253L0 290Z"/>
+  <use href="#grove" transform="translate(1176 141) scale(.87)"/>
+  <use href="#tree" transform="translate(1318 127) scale(.94)"/>
+  <use href="#tree" transform="translate(1352 125) scale(.72)"/>
+  <path fill="#8fd486" d="M1440 84Q1347 121 1209 126T959 187L748 221 1440 258Z"/>
+  <g transform="translate(1216 139)">
+    <path fill="#fffbed" d="M0 0V-30L21-52 43-30V0Z"/>
+    <path fill="#dfebc9" d="M43 0V-30H88V0Z"/>
+    <path fill="#46847a" d="M64-46V-59H71V-46Z"/>
+    <path fill="#39756c" d="M-6-27 20-56H70L94-27H40L20-49 1-27Z"/>
+    <path fill="#47796d" d="M15 0V-20H26V0M51-19H60V-9H51ZM71-19H80V-9H71Z"/>
+    <circle cx="20" cy="-32" r="4" fill="#72b2a5"/>
+  </g>
+  <path fill="url(#grass)" d="M0 110C289 107 494 308 827 211Q1172 108 1440 135V300H0Z"/>
+  <path fill="#fff1bf" d="M1234 138C1080 159 1216 172 1150 195S1007 225 903 300H757C925 219 1060 212 1134 189S1061 159 1234 138Z"/>
+  <path fill="#acd974" d="M0 137Q178 151 357 235L0 275ZM1440 143Q1359 148 1210 194T1048 241L1440 216Z"/>
+  <path fill="url(#bank)" d="M0 153Q134 189 358 233T751 300H0ZM1440 151Q1327 196 1177 229T893 300H1440Z"/>
+  <path fill="#fff" opacity=".22" filter="url(#paper)" d="M0 110C289 107 494 308 827 211Q1172 108 1440 135V300H0Z"/>
+
+  <use href="#flowers" transform="translate(139 158) scale(.86)"/>
+  <use href="#flowers" transform="translate(249 197) scale(.7)"/>
+  <use href="#flowers" transform="translate(375 220) scale(.55)"/>
+  <use href="#flowers" transform="translate(605 262) scale(.9)"/>
+  <use href="#flowers" transform="translate(853 229) scale(.75)"/>
+  <use href="#flowers" transform="translate(977 193) scale(.62)"/>
+  <use href="#flowers" transform="translate(1259 166) scale(.74)"/>
+  <use href="#flowers" transform="translate(1182 209)"/>
+  <use href="#flowers" transform="translate(334 264) scale(1.35)"/>
+  <use href="#flowers" transform="translate(1056 283) scale(1.3)"/>
+  <use href="#flowers" transform="translate(479 285)"/>
+  <use href="#leaves" transform="translate(54 300) scale(1.45)"/>
+  <use href="#leaves" transform="translate(149 300) scale(.86)"/>
+  <use href="#leaves" transform="translate(248 300) scale(.56)"/>
+  <use href="#leaves" transform="translate(1394 300) scale(1.6)"/>
+  <use href="#leaves" transform="translate(1283 300) scale(.83)"/>
+  <use href="#daisy" transform="translate(26 200) rotate(-7) scale(1.35)"/>
+  <use href="#daisy" transform="translate(113 235) rotate(25) scale(.92)"/>
+  <use href="#daisy" transform="translate(181 265) rotate(3) scale(.65)"/>
+  <use href="#daisy" transform="translate(299 278) rotate(30) scale(.48)"/>
+  <use href="#daisy" transform="translate(1157 273) scale(.6)"/>
+  <use href="#daisy" transform="translate(1254 242) rotate(-18) scale(1.05)"/>
+  <use href="#daisy" transform="translate(1325 264) rotate(29) scale(.78)"/>
+  <use href="#daisy" transform="translate(1397 207) rotate(30) scale(1.38)"/>
+</svg>
